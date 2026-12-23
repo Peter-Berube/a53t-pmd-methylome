@@ -1,0 +1,146 @@
+[
+ [
+  "K_iPSC",
+  "GSE156723",
+  "iPSC",
+  "bismark",
+  "hg19",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4743nnn/GSM4743053/suppl/GSM4743053_iPSC_wgbs_bismark_bt2_pe_deduplicated_bismark_hg19.cov.gz"
+ ],
+ [
+  "K_NPC",
+  "GSE156723",
+  "NPC",
+  "bismark",
+  "hg19",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4743nnn/GSM4743054/suppl/GSM4743054_NPC_wgbs_bismark_bt2_pe_deduplicated_bismark_hg19.cov.gz"
+ ],
+ [
+  "K_EN",
+  "GSE156723",
+  "early neuron",
+  "bismark",
+  "hg19",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4743nnn/GSM4743055/suppl/GSM4743055_EN_wgbs_bismark_bt2_pe_deduplicated_bismark_hg19.cov.gz"
+ ],
+ [
+  "T_VNPC_1",
+  "GSE294191",
+  "ventral NPC",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900161/suppl/GSM8900161_WT_V-NPC_Sample1.bg.tab.gz"
+ ],
+ [
+  "T_VIN_1",
+  "GSE294191",
+  "interneuron",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900157/suppl/GSM8900157_WT_V-IN_Sample1.bg.tab.gz"
+ ],
+ [
+  "T_DIN_1",
+  "GSE294191",
+  "cortical neuron",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900150/suppl/GSM8900150_WT_D-IN_Sample1.bg.tab.gz"
+ ],
+ [
+  "T_iGlut_1",
+  "GSE294191",
+  "NGN2 neuron",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900154/suppl/GSM8900154_WT_iGlut_Sample1.bg.tab.gz"
+ ],
+ [
+  "T_VNPC_2",
+  "GSE294191",
+  "ventral NPC",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900162/suppl/GSM8900162_WT_V-NPC_Sample2.bg.tab.gz"
+ ],
+ [
+  "T_VIN_2",
+  "GSE294191",
+  "interneuron",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900158/suppl/GSM8900158_WT_V-IN_Sample2.bg.tab.gz"
+ ],
+ [
+  "T_DIN_2",
+  "GSE294191",
+  "cortical neuron",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900151/suppl/GSM8900151_WT_D-IN_Sample2.bg.tab.gz"
+ ],
+ [
+  "T_iGlut_2",
+  "GSE294191",
+  "NGN2 neuron",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900155/suppl/GSM8900155_WT_iGlut_Sample2.bg.tab.gz"
+ ],
+ [
+  "T_VNPC_3",
+  "GSE294191",
+  "ventral NPC",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900163/suppl/GSM8900163_WT_V-NPC_Sample3.bg.tab.gz"
+ ],
+ [
+  "T_VIN_3",
+  "GSE294191",
+  "interneuron",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900159/suppl/GSM8900159_WT_V-IN_Sample3.bg.tab.gz"
+ ],
+ [
+  "T_DIN_3",
+  "GSE294191",
+  "cortical neuron",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900152/suppl/GSM8900152_WT_D-IN_Sample3.bg.tab.gz"
+ ],
+ [
+  "T_iGlut_3",
+  "GSE294191",
+  "NGN2 neuron",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900156/suppl/GSM8900156_WT_iGlut_Sample3.bg.tab.gz"
+ ],
+ [
+  "T_VNPC_4",
+  "GSE294191",
+  "ventral NPC",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900164/suppl/GSM8900164_WT_V-NPC_Sample4.bg.tab.gz"
+ ],
+ [
+  "T_VIN_4",
+  "GSE294191",
+  "interneuron",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900160/suppl/GSM8900160_WT_V-IN_Sample4.bg.tab.gz"
+ ],
+ [
+  "T_DIN_4",
+  "GSE294191",
+  "cortical neuron",
+  "dackel",
+  "hg38",
+  "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8900nnn/GSM8900153/suppl/GSM8900153_WT_D-IN_Sample4.bg.tab.gz"
+ ]
+]

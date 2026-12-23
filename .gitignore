@@ -1,0 +1,9 @@
+raw/
+analysis/output/
+figures/output/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+data/
+data/intermediate/figS12_panelB_values.csv
